@@ -13,7 +13,7 @@ terraform {
     # Optional DynamoDB for state locking. See https://developer.hashicorp.com/terraform/language/settings/backends/s3 for details.
     dynamodb_table = "terraformstate-backend"
     encrypt        = true
-    role_arn       = "arn:aws:iam::<your-aws-account-no>:role/<terraform-s3-backend-access-role>"
+    role_arn       = "arn:aws:iam::205882268525:role/Terraform-backend-access-role"
   }
 }
 
