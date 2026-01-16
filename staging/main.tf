@@ -7,11 +7,11 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "<your-bucket-name>"
+    bucket         = "statebucketterraform-254"
     key            = "terraform-staging.tfstate"
-    region         = "<bucket-region>"
+    region         = "us-east-1"
     # Optional DynamoDB for state locking. See https://developer.hashicorp.com/terraform/language/settings/backends/s3 for details.
-    # dynamodb_table = "terraform-state-lock-table"
+    dynamodb_table = "terraformstate-backend"
     encrypt        = true
     role_arn       = "arn:aws:iam::<your-aws-account-no>:role/<terraform-s3-backend-access-role>"
   }
